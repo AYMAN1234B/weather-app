@@ -2,10 +2,10 @@
 
 A modern, responsive weather application built with **React + Vite + Tailwind CSS**. Fetches real-time weather data from the **OpenWeatherMap API**.
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/YOUR_NETLIFY_SITE_ID/deploy-status)](https://app.netlify.com/sites/YOUR_SITE/deploys)
+
 
 ## ✨ **Live Demo**
-[https://your-weather-app.netlify.app](https://your-weather-app.netlify.app)
+https://weather-app-kiug.vercel.app/
 
 ## 📱 **Features**
 - 🔍 Search weather by city name
